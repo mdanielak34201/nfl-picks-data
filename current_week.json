@@ -569,6 +569,60 @@
     {
       "week": 16,
       "season": 2026,
+      "model_name": "TE_Receiving_Yards_V2_clean",
+      "player_name": "Mark Redman",
+      "team": "GB",
+      "opponent": "CHI",
+      "market": "Receiving Yds",
+      "model_prediction": 19.576935907997115,
+      "vegas_line": 0.5,
+      "best_line": 0.5,
+      "best_book": "DraftKings",
+      "best_odds": -110,
+      "edge": 19.076935907997115,
+      "kelly_fraction": 0.3364,
+      "bet_size": 170.0,
+      "confidence_tier": "high",
+      "pick_cancelled": false,
+      "status": "pending",
+      "game_type": "REG",
+      "day_generated": "FRI",
+      "commence_time": "2026-12-25T18:03:23Z",
+      "game_date": "2026-12-25",
+      "consensus_line": 0.5,
+      "book_lines": {
+        "DraftKings": 0.5,
+        "FanDuel": 0.5,
+        "BetMGM": 0.5
+      },
+      "line_disparity": 0.0,
+      "book_urls": {
+        "DraftKings": "https://sportsbook.draftkings.com/leagues/football/nfl",
+        "FanDuel": "https://sportsbook.fanduel.com/navigation/nfl",
+        "BetMGM": "https://sports.betmgm.com/en/sports/football-11/betting/usa-9/nfl-35",
+        "Caesars": "https://sportsbook.caesars.com/us/il/bet/football",
+        "BetRivers": "https://il.betrivers.com/sportsbook/football"
+      },
+      "best_book_url": "https://sportsbook.draftkings.com/leagues/football/nfl",
+      "pick_id": 4910,
+      "team_abbr": "GB",
+      "home_team": "Chicago Bears",
+      "away_team": "Green Bay Packers",
+      "opponent_abbr": "CHI",
+      "lines": {
+        "DraftKings": 0.5,
+        "FanDuel": 0.5,
+        "BetMGM": 0.5
+      },
+      "direction": "OVER",
+      "confidence_pct": 19.1,
+      "is_starred": true,
+      "game_time_ct": "12:03 PM CT",
+      "rank": 11
+    },
+    {
+      "week": 16,
+      "season": 2026,
       "model_name": "WR_Receiving_Yards_V3_vegas",
       "player_name": "Roman Wilson",
       "team": "PIT",
@@ -616,7 +670,7 @@
       "confidence_pct": 19.0,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 11
+      "rank": 12
     },
     {
       "game_id": "ca8982dccb6c3ae01525800317287f02",
@@ -676,7 +730,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "3:30 PM CT",
-      "rank": 12
+      "rank": 13
     },
     {
       "week": 16,
@@ -730,7 +784,7 @@
       "confidence_pct": 18.7,
       "is_starred": true,
       "game_time_ct": "3:25 PM CT",
-      "rank": 13
+      "rank": 14
     },
     {
       "game_id": "74cb0e112d069cdbda1671ae85531f43",
@@ -788,7 +842,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "12:00 PM CT",
-      "rank": 14
+      "rank": 15
     },
     {
       "game_id": "ca8982dccb6c3ae01525800317287f02",
@@ -848,7 +902,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "3:30 PM CT",
-      "rank": 15
+      "rank": 16
     },
     {
       "week": 16,
@@ -900,7 +954,7 @@
       "confidence_pct": 18.4,
       "is_starred": true,
       "game_time_ct": "3:30 PM CT",
-      "rank": 16
+      "rank": 17
     },
     {
       "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
@@ -960,7 +1014,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "7:15 PM CT",
-      "rank": 17
+      "rank": 18
     },
     {
       "week": 16,
@@ -1014,7 +1068,7 @@
       "confidence_pct": 18.2,
       "is_starred": true,
       "game_time_ct": "7:15 PM CT",
-      "rank": 18
+      "rank": 19
     },
     {
       "week": 16,
@@ -1068,7 +1122,7 @@
       "confidence_pct": 18.1,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 19
+      "rank": 20
     },
     {
       "week": 16,
@@ -1122,7 +1176,7 @@
       "confidence_pct": 18.1,
       "is_starred": true,
       "game_time_ct": "7:15 PM CT",
-      "rank": 20
+      "rank": 21
     },
     {
       "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
@@ -1180,7 +1234,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "7:15 PM CT",
-      "rank": 21
+      "rank": 22
     },
     {
       "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
@@ -1242,7 +1296,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "7:15 PM CT",
-      "rank": 22
+      "rank": 23
     },
     {
       "week": 16,
@@ -1294,7 +1348,7 @@
       "confidence_pct": 17.9,
       "is_starred": true,
       "game_time_ct": "7:15 PM CT",
-      "rank": 23
+      "rank": 24
     },
     {
       "week": 16,
@@ -1350,7 +1404,7 @@
       "confidence_pct": 17.8,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 24
+      "rank": 25
     },
     {
       "week": 16,
@@ -1402,7 +1456,7 @@
       "confidence_pct": 17.4,
       "is_starred": true,
       "game_time_ct": "3:30 PM CT",
-      "rank": 25
+      "rank": 26
     },
     {
       "game_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -1464,7 +1518,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "3:30 PM CT",
-      "rank": 26
+      "rank": 27
     },
     {
       "week": 16,
@@ -1520,7 +1574,7 @@
       "confidence_pct": 16.8,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 27
+      "rank": 28
     },
     {
       "week": 16,
@@ -1572,7 +1626,7 @@
       "confidence_pct": 16.4,
       "is_starred": true,
       "game_time_ct": "7:20 PM CT",
-      "rank": 28
+      "rank": 29
     },
     {
       "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
@@ -1634,7 +1688,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "7:00 PM CT",
-      "rank": 29
+      "rank": 30
     },
     {
       "week": 16,
@@ -1688,7 +1742,7 @@
       "confidence_pct": 16.2,
       "is_starred": true,
       "game_time_ct": "3:30 PM CT",
-      "rank": 30
+      "rank": 31
     },
     {
       "week": 16,
@@ -1744,7 +1798,7 @@
       "confidence_pct": 16.2,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 31
+      "rank": 32
     },
     {
       "game_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -1806,7 +1860,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "3:30 PM CT",
-      "rank": 32
+      "rank": 33
     },
     {
       "week": 16,
@@ -1858,7 +1912,7 @@
       "confidence_pct": 16.0,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 33
+      "rank": 34
     },
     {
       "game_id": "ca8982dccb6c3ae01525800317287f02",
@@ -1918,7 +1972,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "3:30 PM CT",
-      "rank": 34
+      "rank": 35
     },
     {
       "week": 16,
@@ -1972,7 +2026,7 @@
       "confidence_pct": 16.0,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 35
+      "rank": 36
     },
     {
       "game_id": "fc7cce3ae7c73cc7151357829e11b6d5",
@@ -2028,7 +2082,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "3:25 PM CT",
-      "rank": 36
+      "rank": 37
     },
     {
       "game_id": "ca8982dccb6c3ae01525800317287f02",
@@ -2086,7 +2140,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "3:30 PM CT",
-      "rank": 37
+      "rank": 38
     },
     {
       "week": 16,
@@ -2138,7 +2192,61 @@
       "confidence_pct": 15.7,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 38
+      "rank": 39
+    },
+    {
+      "week": 16,
+      "season": 2026,
+      "model_name": "WR_Receiving_Yards_V3_vegas",
+      "player_name": "Van Jefferson",
+      "team": "WAS",
+      "opponent": "MIN",
+      "market": "Receiving Yds",
+      "model_prediction": 24.23669921054648,
+      "vegas_line": 9.5,
+      "best_line": 8.5,
+      "best_book": "FanDuel",
+      "best_odds": -110,
+      "edge": 15.73669921054648,
+      "kelly_fraction": 0.2125,
+      "bet_size": 170.0,
+      "confidence_tier": "high",
+      "pick_cancelled": false,
+      "status": "pending",
+      "game_type": "REG",
+      "day_generated": "FRI",
+      "commence_time": "2026-12-27T01:00:00Z",
+      "game_date": "2026-12-26",
+      "consensus_line": 9.5,
+      "book_lines": {
+        "DraftKings": 10.5,
+        "FanDuel": 8.5,
+        "BetMGM": 9.5
+      },
+      "line_disparity": 2.0,
+      "book_urls": {
+        "DraftKings": "https://sportsbook.draftkings.com/leagues/football/nfl",
+        "FanDuel": "https://sportsbook.fanduel.com/navigation/nfl",
+        "BetMGM": "https://sports.betmgm.com/en/sports/football-11/betting/usa-9/nfl-35",
+        "Caesars": "https://sportsbook.caesars.com/us/il/bet/football",
+        "BetRivers": "https://il.betrivers.com/sportsbook/football"
+      },
+      "best_book_url": "https://sportsbook.fanduel.com/navigation/nfl",
+      "pick_id": 4909,
+      "team_abbr": "WAS",
+      "home_team": "Minnesota Vikings",
+      "away_team": "Washington Commanders",
+      "opponent_abbr": "MIN",
+      "lines": {
+        "DraftKings": 10.5,
+        "FanDuel": 8.5,
+        "BetMGM": 9.5
+      },
+      "direction": "OVER",
+      "confidence_pct": 15.7,
+      "is_starred": true,
+      "game_time_ct": "7:00 PM CT",
+      "rank": 40
     },
     {
       "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
@@ -2198,7 +2306,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "7:00 PM CT",
-      "rank": 39
+      "rank": 41
     },
     {
       "game_id": "3f226ec5402c6ec4d84a59be80c2fa67",
@@ -2260,7 +2368,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-24",
       "game_time_ct": "7:15 PM CT",
-      "rank": 40
+      "rank": 42
     },
     {
       "week": 16,
@@ -2312,7 +2420,7 @@
       "confidence_pct": 15.5,
       "is_starred": true,
       "game_time_ct": "7:20 PM CT",
-      "rank": 41
+      "rank": 43
     },
     {
       "game_id": "2828c07018dfafbe96aba205809cc7ac",
@@ -2374,7 +2482,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "12:00 PM CT",
-      "rank": 42
+      "rank": 44
     },
     {
       "week": 16,
@@ -2430,7 +2538,7 @@
       "confidence_pct": 15.5,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 43
+      "rank": 45
     },
     {
       "week": 16,
@@ -2484,7 +2592,7 @@
       "confidence_pct": 15.4,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 44
+      "rank": 46
     },
     {
       "week": 16,
@@ -2538,7 +2646,7 @@
       "confidence_pct": 15.3,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 45
+      "rank": 47
     },
     {
       "week": 16,
@@ -2590,7 +2698,7 @@
       "confidence_pct": 15.3,
       "is_starred": true,
       "game_time_ct": "12:00 PM CT",
-      "rank": 46
+      "rank": 48
     },
     {
       "game_id": "fc7cce3ae7c73cc7151357829e11b6d5",
@@ -2646,7 +2754,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "3:25 PM CT",
-      "rank": 47
+      "rank": 49
     },
     {
       "game_id": "fc7cce3ae7c73cc7151357829e11b6d5",
@@ -2704,7 +2812,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "3:25 PM CT",
-      "rank": 48
+      "rank": 50
     },
     {
       "game_id": "ca8982dccb6c3ae01525800317287f02",
@@ -2764,7 +2872,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "3:30 PM CT",
-      "rank": 49
+      "rank": 51
     },
     {
       "game_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -2826,7 +2934,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "3:30 PM CT",
-      "rank": 50
+      "rank": 52
     },
     {
       "game_id": "b1c4ec04c3398a9efa25492000858384",
@@ -2886,7 +2994,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "7:20 PM CT",
-      "rank": 51
+      "rank": 53
     },
     {
       "game_id": "3f226ec5402c6ec4d84a59be80c2fa67",
@@ -2946,7 +3054,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-24",
       "game_time_ct": "7:15 PM CT",
-      "rank": 52
+      "rank": 54
     },
     {
       "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
@@ -3008,7 +3116,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "7:00 PM CT",
-      "rank": 53
+      "rank": 55
     },
     {
       "week": 16,
@@ -3058,7 +3166,7 @@
       "confidence_pct": 14.7,
       "is_starred": false,
       "game_time_ct": "12:00 PM CT",
-      "rank": 54
+      "rank": 56
     },
     {
       "game_id": "b1c4ec04c3398a9efa25492000858384",
@@ -3118,7 +3226,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "7:20 PM CT",
-      "rank": 55
+      "rank": 57
     },
     {
       "game_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -3180,7 +3288,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "3:30 PM CT",
-      "rank": 56
+      "rank": 58
     },
     {
       "week": 16,
@@ -3232,7 +3340,7 @@
       "confidence_pct": 14.5,
       "is_starred": false,
       "game_time_ct": "12:00 PM CT",
-      "rank": 57
+      "rank": 59
     },
     {
       "game_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
@@ -3292,7 +3400,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-28",
       "game_time_ct": "7:15 PM CT",
-      "rank": 58
+      "rank": 60
     },
     {
       "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
@@ -3348,7 +3456,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "7:00 PM CT",
-      "rank": 59
+      "rank": 61
     },
     {
       "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
@@ -3410,7 +3518,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "7:15 PM CT",
-      "rank": 60
+      "rank": 62
     },
     {
       "game_id": "2828c07018dfafbe96aba205809cc7ac",
@@ -3472,7 +3580,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "12:00 PM CT",
-      "rank": 61
+      "rank": 63
     },
     {
       "week": 16,
@@ -3526,7 +3634,7 @@
       "confidence_pct": 13.8,
       "is_starred": false,
       "game_time_ct": "12:00 PM CT",
-      "rank": 62
+      "rank": 64
     },
     {
       "week": 16,
@@ -3582,7 +3690,7 @@
       "confidence_pct": 13.6,
       "is_starred": false,
       "game_time_ct": "12:00 PM CT",
-      "rank": 63
+      "rank": 65
     },
     {
       "game_id": "0f23afce92c2f0af28973c0a7533763e",
@@ -3642,7 +3750,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "12:00 PM CT",
-      "rank": 64
+      "rank": 66
     },
     {
       "game_id": "3f226ec5402c6ec4d84a59be80c2fa67",
@@ -3704,7 +3812,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-24",
       "game_time_ct": "7:15 PM CT",
-      "rank": 65
+      "rank": 67
     },
     {
       "week": 16,
@@ -3758,7 +3866,7 @@
       "confidence_pct": 13.3,
       "is_starred": false,
       "game_time_ct": "7:20 PM CT",
-      "rank": 66
+      "rank": 68
     },
     {
       "week": 16,
@@ -3812,7 +3920,7 @@
       "confidence_pct": 13.2,
       "is_starred": false,
       "game_time_ct": "12:00 PM CT",
-      "rank": 67
+      "rank": 69
     },
     {
       "game_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
@@ -3872,7 +3980,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-28",
       "game_time_ct": "7:15 PM CT",
-      "rank": 68
+      "rank": 70
     },
     {
       "game_id": "74cb0e112d069cdbda1671ae85531f43",
@@ -3930,7 +4038,59 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "12:00 PM CT",
-      "rank": 69
+      "rank": 71
+    },
+    {
+      "week": 16,
+      "season": 2026,
+      "model_name": "WR_Receiving_Yards_V3_vegas",
+      "player_name": "Bo Melton",
+      "team": "GB",
+      "opponent": "CHI",
+      "market": "Receiving Yds",
+      "model_prediction": 13.090449169178626,
+      "vegas_line": 0.5,
+      "best_line": 0.5,
+      "best_book": "DraftKings",
+      "best_odds": -110,
+      "edge": 12.590449169178626,
+      "kelly_fraction": 0.2125,
+      "bet_size": 170.0,
+      "confidence_tier": "medium",
+      "pick_cancelled": false,
+      "status": "pending",
+      "game_type": "REG",
+      "day_generated": "FRI",
+      "commence_time": "2026-12-25T18:03:23Z",
+      "game_date": "2026-12-25",
+      "consensus_line": 0.5,
+      "book_lines": {
+        "DraftKings": 0.5,
+        "FanDuel": 0.5
+      },
+      "line_disparity": 0.0,
+      "book_urls": {
+        "DraftKings": "https://sportsbook.draftkings.com/leagues/football/nfl",
+        "FanDuel": "https://sportsbook.fanduel.com/navigation/nfl",
+        "BetMGM": "https://sports.betmgm.com/en/sports/football-11/betting/usa-9/nfl-35",
+        "Caesars": "https://sportsbook.caesars.com/us/il/bet/football",
+        "BetRivers": "https://il.betrivers.com/sportsbook/football"
+      },
+      "best_book_url": "https://sportsbook.draftkings.com/leagues/football/nfl",
+      "pick_id": 4908,
+      "team_abbr": "GB",
+      "home_team": "Chicago Bears",
+      "away_team": "Green Bay Packers",
+      "opponent_abbr": "CHI",
+      "lines": {
+        "DraftKings": 0.5,
+        "FanDuel": 0.5
+      },
+      "direction": "OVER",
+      "confidence_pct": 12.6,
+      "is_starred": false,
+      "game_time_ct": "12:03 PM CT",
+      "rank": 72
     },
     {
       "week": 16,
@@ -3984,7 +4144,59 @@
       "confidence_pct": 12.5,
       "is_starred": false,
       "game_time_ct": "12:00 PM CT",
-      "rank": 70
+      "rank": 73
+    },
+    {
+      "week": 16,
+      "season": 2026,
+      "model_name": "TE_Receiving_Yards_V2_clean",
+      "player_name": "Matthew Hibner",
+      "team": "BAL",
+      "opponent": "CLE",
+      "market": "Receiving Yds",
+      "model_prediction": 22.772218503320207,
+      "vegas_line": 10.5,
+      "best_line": 10.5,
+      "best_book": "DraftKings",
+      "best_odds": -110,
+      "edge": 12.272218503320207,
+      "kelly_fraction": 0.3364,
+      "bet_size": 170.0,
+      "confidence_tier": "medium",
+      "pick_cancelled": false,
+      "status": "pending",
+      "game_type": "REG",
+      "day_generated": "FRI",
+      "commence_time": "2026-12-27T18:00:00Z",
+      "game_date": "2026-12-27",
+      "consensus_line": 10.5,
+      "book_lines": {
+        "DraftKings": 10.5,
+        "FanDuel": 10.5
+      },
+      "line_disparity": 0.0,
+      "book_urls": {
+        "DraftKings": "https://sportsbook.draftkings.com/leagues/football/nfl",
+        "FanDuel": "https://sportsbook.fanduel.com/navigation/nfl",
+        "BetMGM": "https://sports.betmgm.com/en/sports/football-11/betting/usa-9/nfl-35",
+        "Caesars": "https://sportsbook.caesars.com/us/il/bet/football",
+        "BetRivers": "https://il.betrivers.com/sportsbook/football"
+      },
+      "best_book_url": "https://sportsbook.draftkings.com/leagues/football/nfl",
+      "pick_id": 4912,
+      "team_abbr": "BAL",
+      "home_team": "Baltimore Ravens",
+      "away_team": "Cleveland Browns",
+      "opponent_abbr": "CLE",
+      "lines": {
+        "DraftKings": 10.5,
+        "FanDuel": 10.5
+      },
+      "direction": "OVER",
+      "confidence_pct": 12.3,
+      "is_starred": false,
+      "game_time_ct": "12:00 PM CT",
+      "rank": 74
     },
     {
       "game_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -4046,7 +4258,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "3:30 PM CT",
-      "rank": 71
+      "rank": 75
     },
     {
       "game_id": "0f23afce92c2f0af28973c0a7533763e",
@@ -4106,7 +4318,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "12:00 PM CT",
-      "rank": 72
+      "rank": 76
     },
     {
       "game_id": "fc7cce3ae7c73cc7151357829e11b6d5",
@@ -4162,7 +4374,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "3:25 PM CT",
-      "rank": 73
+      "rank": 77
     },
     {
       "week": 16,
@@ -4214,7 +4426,7 @@
       "confidence_pct": 12.0,
       "is_starred": false,
       "game_time_ct": "3:05 PM CT",
-      "rank": 74
+      "rank": 78
     },
     {
       "game_id": "ca8982dccb6c3ae01525800317287f02",
@@ -4274,7 +4486,61 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "3:30 PM CT",
-      "rank": 75
+      "rank": 79
+    },
+    {
+      "week": 16,
+      "season": 2026,
+      "model_name": "RB_Rushing_Yards_V4_vegas",
+      "player_name": "Samaje Perine",
+      "team": "CIN",
+      "opponent": "IND",
+      "market": "Rushing Yds",
+      "model_prediction": 34.231086463065665,
+      "vegas_line": 23.5,
+      "best_line": 22.5,
+      "best_book": "FanDuel",
+      "best_odds": -110,
+      "edge": 11.731086463065665,
+      "kelly_fraction": 0.3196,
+      "bet_size": 170.0,
+      "confidence_tier": "medium",
+      "pick_cancelled": false,
+      "status": "pending",
+      "game_type": "REG",
+      "day_generated": "FRI",
+      "commence_time": "2026-12-26T21:30:00Z",
+      "game_date": "2026-12-26",
+      "consensus_line": 23.5,
+      "book_lines": {
+        "DraftKings": 23.5,
+        "FanDuel": 22.5,
+        "BetRivers": 23.5
+      },
+      "line_disparity": 1.0,
+      "book_urls": {
+        "DraftKings": "https://sportsbook.draftkings.com/leagues/football/nfl",
+        "FanDuel": "https://sportsbook.fanduel.com/navigation/nfl",
+        "BetMGM": "https://sports.betmgm.com/en/sports/football-11/betting/usa-9/nfl-35",
+        "Caesars": "https://sportsbook.caesars.com/us/il/bet/football",
+        "BetRivers": "https://il.betrivers.com/sportsbook/football"
+      },
+      "best_book_url": "https://sportsbook.fanduel.com/navigation/nfl",
+      "pick_id": 4907,
+      "team_abbr": "CIN",
+      "home_team": "Indianapolis Colts",
+      "away_team": "Cincinnati Bengals",
+      "opponent_abbr": "IND",
+      "lines": {
+        "DraftKings": 23.5,
+        "FanDuel": 22.5,
+        "BetRivers": 23.5
+      },
+      "direction": "OVER",
+      "confidence_pct": 11.7,
+      "is_starred": false,
+      "game_time_ct": "3:30 PM CT",
+      "rank": 80
     },
     {
       "game_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -4336,7 +4602,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "3:30 PM CT",
-      "rank": 76
+      "rank": 81
     },
     {
       "week": 16,
@@ -4388,7 +4654,7 @@
       "confidence_pct": 11.7,
       "is_starred": false,
       "game_time_ct": "7:15 PM CT",
-      "rank": 77
+      "rank": 82
     },
     {
       "game_id": "fc7cce3ae7c73cc7151357829e11b6d5",
@@ -4444,7 +4710,61 @@
       "day_generated": "TUE",
       "game_date": "2026-12-27",
       "game_time_ct": "3:25 PM CT",
-      "rank": 78
+      "rank": 83
+    },
+    {
+      "week": 16,
+      "season": 2026,
+      "model_name": "TE_Receiving_Yards_V2_clean",
+      "player_name": "Michael Mayer",
+      "team": "LV",
+      "opponent": "TEN",
+      "market": "Receiving Yds",
+      "model_prediction": 37.57843589619186,
+      "vegas_line": 27.5,
+      "best_line": 26.5,
+      "best_book": "BetRivers",
+      "best_odds": -110,
+      "edge": 11.078435896191863,
+      "kelly_fraction": 0.3364,
+      "bet_size": 170.0,
+      "confidence_tier": "medium",
+      "pick_cancelled": false,
+      "status": "pending",
+      "game_type": "REG",
+      "day_generated": "FRI",
+      "commence_time": "2026-12-27T21:05:00Z",
+      "game_date": "2026-12-27",
+      "consensus_line": 27.5,
+      "book_lines": {
+        "DraftKings": 27.5,
+        "FanDuel": 28.5,
+        "BetRivers": 26.5
+      },
+      "line_disparity": 2.0,
+      "book_urls": {
+        "DraftKings": "https://sportsbook.draftkings.com/leagues/football/nfl",
+        "FanDuel": "https://sportsbook.fanduel.com/navigation/nfl",
+        "BetMGM": "https://sports.betmgm.com/en/sports/football-11/betting/usa-9/nfl-35",
+        "Caesars": "https://sportsbook.caesars.com/us/il/bet/football",
+        "BetRivers": "https://il.betrivers.com/sportsbook/football"
+      },
+      "best_book_url": "https://il.betrivers.com/sportsbook/football",
+      "pick_id": 4913,
+      "team_abbr": "LV",
+      "home_team": "Las Vegas Raiders",
+      "away_team": "Tennessee Titans",
+      "opponent_abbr": "TEN",
+      "lines": {
+        "DraftKings": 27.5,
+        "FanDuel": 28.5,
+        "BetRivers": 26.5
+      },
+      "direction": "OVER",
+      "confidence_pct": 11.1,
+      "is_starred": false,
+      "game_time_ct": "3:05 PM CT",
+      "rank": 84
     },
     {
       "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
@@ -4504,7 +4824,7 @@
       "day_generated": "TUE",
       "game_date": "2026-12-26",
       "game_time_ct": "7:00 PM CT",
-      "rank": 79
+      "rank": 85
     },
     {
       "week": 16,
@@ -4558,7 +4878,61 @@
       "confidence_pct": 10.6,
       "is_starred": false,
       "game_time_ct": "12:00 PM CT",
-      "rank": 80
+      "rank": 86
+    },
+    {
+      "week": 16,
+      "season": 2026,
+      "model_name": "TE_Receiving_Yards_V2_clean",
+      "player_name": "Tyler Higbee",
+      "team": "LA",
+      "opponent": "LAR",
+      "market": "Receiving Yds",
+      "model_prediction": 37.048803817817145,
+      "vegas_line": 26.5,
+      "best_line": 26.5,
+      "best_book": "DraftKings",
+      "best_odds": -110,
+      "edge": 10.548803817817145,
+      "kelly_fraction": 0.3364,
+      "bet_size": 170.0,
+      "confidence_tier": "medium",
+      "pick_cancelled": false,
+      "status": "pending",
+      "game_type": "REG",
+      "day_generated": "FRI",
+      "commence_time": "2026-12-26T01:15:00Z",
+      "game_date": "2026-12-25",
+      "consensus_line": 26.5,
+      "book_lines": {
+        "DraftKings": 26.5,
+        "FanDuel": 26.5,
+        "BetMGM": 27.5,
+        "BetRivers": 26.5
+      },
+      "line_disparity": 1.0,
+      "book_urls": {
+        "DraftKings": "https://sportsbook.draftkings.com/leagues/football/nfl",
+        "FanDuel": "https://sportsbook.fanduel.com/navigation/nfl",
+        "BetMGM": "https://sports.betmgm.com/en/sports/football-11/betting/usa-9/nfl-35",
+        "Caesars": "https://sportsbook.caesars.com/us/il/bet/football",
+        "BetRivers": "https://il.betrivers.com/sportsbook/football"
+      },
+      "best_book_url": "https://sportsbook.draftkings.com/leagues/football/nfl",
+      "pick_id": 4911,
+      "team_abbr": "LA",
+      "lines": {
+        "DraftKings": 26.5,
+        "FanDuel": 26.5,
+        "BetMGM": 27.5,
+        "BetRivers": 26.5
+      },
+      "opponent_abbr": "",
+      "direction": "OVER",
+      "confidence_pct": 10.5,
+      "is_starred": false,
+      "game_time_ct": "7:15 PM CT",
+      "rank": 87
     },
     {
       "game_id": "b1c4ec04c3398a9efa25492000858384",
@@ -4618,11 +4992,11 @@
       "day_generated": "TUE",
       "game_date": "2026-12-25",
       "game_time_ct": "3:30 PM CT",
-      "rank": 81
+      "rank": 88
     }
   ],
-  "generated_at": "2026-12-24T18:24:15.054741+00:00",
-  "count": 81,
+  "generated_at": "2026-12-25T18:30:16.151393+00:00",
+  "count": 88,
   "week": 16,
   "season": 2026,
   "bankroll": 5627.24,
