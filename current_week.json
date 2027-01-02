@@ -50,7 +50,9 @@
       "confidence_pct": 23.8,
       "is_starred": true,
       "game_time_ct": "7:21 PM CT",
-      "rank": 1
+      "rank": 1,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -106,7 +108,9 @@
       "confidence_pct": 23.7,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 2
+      "rank": 2,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -160,7 +164,9 @@
       "confidence_pct": 23.6,
       "is_starred": true,
       "game_time_ct": "3:31 PM CT",
-      "rank": 3
+      "rank": 3,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -210,7 +216,9 @@
       "confidence_pct": 22.7,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 4
+      "rank": 4,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
@@ -382,7 +390,9 @@
       "confidence_pct": 21.9,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 7
+      "rank": 7,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -434,7 +444,9 @@
       "confidence_pct": 21.5,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 8
+      "rank": 8,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -490,7 +502,9 @@
       "confidence_pct": 21.2,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 9
+      "rank": 9,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
@@ -604,7 +618,9 @@
       "confidence_pct": 21.1,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 11
+      "rank": 11,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -764,7 +780,9 @@
       "confidence_pct": 20.3,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 14
+      "rank": 14,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "f62dba1e231083f489c391271a1f171c",
@@ -1150,7 +1168,9 @@
       "confidence_pct": 19.0,
       "is_starred": true,
       "game_time_ct": "7:01 PM CT",
-      "rank": 21
+      "rank": 21,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -1254,7 +1274,9 @@
       "confidence_pct": 18.8,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 23
+      "rank": 23,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -1358,7 +1380,9 @@
       "confidence_pct": 18.3,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 25
+      "rank": 25,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "b009f04b4f61b264a5163157c3439dc1",
@@ -1476,7 +1500,9 @@
       "confidence_pct": 18.3,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 27
+      "rank": 27,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -1584,7 +1610,9 @@
       "confidence_pct": 18.2,
       "is_starred": true,
       "game_time_ct": "7:21 PM CT",
-      "rank": 29
+      "rank": 29,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -1640,7 +1668,9 @@
       "confidence_pct": 18.0,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 30
+      "rank": 30,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -1696,7 +1726,9 @@
       "confidence_pct": 18.0,
       "is_starred": true,
       "game_time_ct": "7:21 PM CT",
-      "rank": 31
+      "rank": 31,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -1752,7 +1784,9 @@
       "confidence_pct": 18.0,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 32
+      "rank": 32,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -1808,7 +1842,9 @@
       "confidence_pct": 17.8,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 33
+      "rank": 33,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -1914,7 +1950,9 @@
       "confidence_pct": 17.7,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 35
+      "rank": 35,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -2024,7 +2062,9 @@
       "confidence_pct": 17.6,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 37
+      "rank": 37,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "f62dba1e231083f489c391271a1f171c",
@@ -2198,7 +2238,9 @@
       "confidence_pct": 17.6,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 40
+      "rank": 40,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -2252,7 +2294,9 @@
       "confidence_pct": 17.5,
       "is_starred": true,
       "game_time_ct": "3:26 PM CT",
-      "rank": 41
+      "rank": 41,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "f62dba1e231083f489c391271a1f171c",
@@ -2420,7 +2464,9 @@
       "confidence_pct": 17.3,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 44
+      "rank": 44,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -2476,7 +2522,9 @@
       "confidence_pct": 17.2,
       "is_starred": true,
       "game_time_ct": "7:21 PM CT",
-      "rank": 45
+      "rank": 45,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -2530,7 +2578,9 @@
       "confidence_pct": 17.0,
       "is_starred": true,
       "game_time_ct": "3:06 PM CT",
-      "rank": 46
+      "rank": 46,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
@@ -2644,7 +2694,9 @@
       "confidence_pct": 16.8,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 48
+      "rank": 48,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -2700,7 +2752,9 @@
       "confidence_pct": 16.5,
       "is_starred": true,
       "game_time_ct": "7:21 PM CT",
-      "rank": 49
+      "rank": 49,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -2756,7 +2810,9 @@
       "confidence_pct": 16.4,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 50
+      "rank": 50,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -2862,7 +2918,9 @@
       "confidence_pct": 16.2,
       "is_starred": true,
       "game_time_ct": "3:06 PM CT",
-      "rank": 52
+      "rank": 52,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -3026,7 +3084,9 @@
       "confidence_pct": 16.1,
       "is_starred": true,
       "game_time_ct": "7:01 PM CT",
-      "rank": 55
+      "rank": 55,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -3136,7 +3196,9 @@
       "confidence_pct": 16.0,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 57
+      "rank": 57,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -3190,7 +3252,9 @@
       "confidence_pct": 16.0,
       "is_starred": true,
       "game_time_ct": "3:26 PM CT",
-      "rank": 58
+      "rank": 58,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
@@ -3308,7 +3372,9 @@
       "confidence_pct": 15.7,
       "is_starred": true,
       "game_time_ct": "3:26 PM CT",
-      "rank": 60
+      "rank": 60,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "67d842cb73300ef923959105698b63bb",
@@ -3426,7 +3492,9 @@
       "confidence_pct": 15.7,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 62
+      "rank": 62,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -3482,7 +3550,9 @@
       "confidence_pct": 15.7,
       "is_starred": true,
       "game_time_ct": "12:01 PM CT",
-      "rank": 63
+      "rank": 63,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "67d842cb73300ef923959105698b63bb",
@@ -3716,7 +3786,9 @@
       "confidence_pct": 15.5,
       "is_starred": true,
       "game_time_ct": "3:26 PM CT",
-      "rank": 67
+      "rank": 67,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -3768,7 +3840,9 @@
       "confidence_pct": 15.3,
       "is_starred": true,
       "game_time_ct": "3:06 PM CT",
-      "rank": 68
+      "rank": 68,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "b009f04b4f61b264a5163157c3439dc1",
@@ -3886,7 +3960,9 @@
       "confidence_pct": 15.3,
       "is_starred": true,
       "game_time_ct": "7:01 PM CT",
-      "rank": 70
+      "rank": 70,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -4150,7 +4226,9 @@
       "confidence_pct": 15.0,
       "is_starred": false,
       "game_time_ct": "7:01 PM CT",
-      "rank": 75
+      "rank": 75,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "12089441cea51add4694cdde98b4a5b7",
@@ -4262,7 +4340,9 @@
       "confidence_pct": 14.7,
       "is_starred": false,
       "game_time_ct": "3:31 PM CT",
-      "rank": 77
+      "rank": 77,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -4372,7 +4452,9 @@
       "confidence_pct": 14.6,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 79
+      "rank": 79,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -4424,7 +4506,9 @@
       "confidence_pct": 14.5,
       "is_starred": false,
       "game_time_ct": "7:21 PM CT",
-      "rank": 80
+      "rank": 80,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -4476,7 +4560,9 @@
       "confidence_pct": 14.4,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 81
+      "rank": 81,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -4532,7 +4618,9 @@
       "confidence_pct": 14.4,
       "is_starred": false,
       "game_time_ct": "7:16 PM CT",
-      "rank": 82
+      "rank": 82,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "f62dba1e231083f489c391271a1f171c",
@@ -4696,7 +4784,9 @@
       "confidence_pct": 14.3,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 85
+      "rank": 85,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -4752,7 +4842,9 @@
       "confidence_pct": 14.3,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 86
+      "rank": 86,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -4808,7 +4900,9 @@
       "confidence_pct": 14.3,
       "is_starred": false,
       "game_time_ct": "7:01 PM CT",
-      "rank": 87
+      "rank": 87,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -4864,7 +4958,9 @@
       "confidence_pct": 14.2,
       "is_starred": false,
       "game_time_ct": "3:31 PM CT",
-      "rank": 88
+      "rank": 88,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "37bc346543da471e067b695b862ccfe9",
@@ -4974,7 +5070,9 @@
       "confidence_pct": 14.1,
       "is_starred": false,
       "game_time_ct": "7:16 PM CT",
-      "rank": 90
+      "rank": 90,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -5030,7 +5128,9 @@
       "confidence_pct": 13.7,
       "is_starred": false,
       "game_time_ct": "7:01 PM CT",
-      "rank": 91
+      "rank": 91,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -5252,7 +5352,9 @@
       "confidence_pct": 13.5,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 95
+      "rank": 95,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -5308,7 +5410,9 @@
       "confidence_pct": 13.4,
       "is_starred": false,
       "game_time_ct": "3:06 PM CT",
-      "rank": 96
+      "rank": 96,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "12089441cea51add4694cdde98b4a5b7",
@@ -5418,7 +5522,9 @@
       "confidence_pct": 13.3,
       "is_starred": false,
       "game_time_ct": "3:31 PM CT",
-      "rank": 98
+      "rank": 98,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "67d842cb73300ef923959105698b63bb",
@@ -5598,7 +5704,9 @@
       "confidence_pct": 13.2,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 101
+      "rank": 101,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -5652,7 +5760,9 @@
       "confidence_pct": 13.1,
       "is_starred": false,
       "game_time_ct": "7:21 PM CT",
-      "rank": 102
+      "rank": 102,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -5708,7 +5818,9 @@
       "confidence_pct": 13.1,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 103
+      "rank": 103,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -5764,7 +5876,9 @@
       "confidence_pct": 13.0,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 104
+      "rank": 104,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "b009f04b4f61b264a5163157c3439dc1",
@@ -5998,7 +6112,9 @@
       "confidence_pct": 12.7,
       "is_starred": false,
       "game_time_ct": "7:01 PM CT",
-      "rank": 108
+      "rank": 108,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "b009f04b4f61b264a5163157c3439dc1",
@@ -6114,7 +6230,9 @@
       "confidence_pct": 12.5,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 110
+      "rank": 110,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -6170,7 +6288,9 @@
       "confidence_pct": 12.3,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 111
+      "rank": 111,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -6342,7 +6462,9 @@
       "confidence_pct": 12.1,
       "is_starred": false,
       "game_time_ct": "3:31 PM CT",
-      "rank": 114
+      "rank": 114,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -6568,7 +6690,9 @@
       "confidence_pct": 11.8,
       "is_starred": false,
       "game_time_ct": "7:16 PM CT",
-      "rank": 118
+      "rank": 118,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -6624,7 +6748,9 @@
       "confidence_pct": 11.8,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 119
+      "rank": 119,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "c96a3e9e40569b4ed5a546dff131c61d",
@@ -6800,7 +6926,9 @@
       "confidence_pct": 11.6,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 122
+      "rank": 122,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -6904,7 +7032,9 @@
       "confidence_pct": 11.6,
       "is_starred": false,
       "game_time_ct": "7:01 PM CT",
-      "rank": 124
+      "rank": 124,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -6960,7 +7090,9 @@
       "confidence_pct": 11.5,
       "is_starred": false,
       "game_time_ct": "7:21 PM CT",
-      "rank": 125
+      "rank": 125,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -7120,7 +7252,9 @@
       "confidence_pct": 11.2,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 128
+      "rank": 128,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -7408,7 +7542,9 @@
       "confidence_pct": 11.0,
       "is_starred": false,
       "game_time_ct": "7:16 PM CT",
-      "rank": 133
+      "rank": 133,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -7464,7 +7600,9 @@
       "confidence_pct": 10.9,
       "is_starred": false,
       "game_time_ct": "7:21 PM CT",
-      "rank": 134
+      "rank": 134,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 1,
@@ -7514,7 +7652,9 @@
       "confidence_pct": 10.8,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 135
+      "rank": 135,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "game_id": "bfe51fa0034c9d22a69ffd80e2d717f5",
@@ -7726,7 +7866,9 @@
       "confidence_pct": 10.5,
       "is_starred": false,
       "game_time_ct": "12:01 PM CT",
-      "rank": 139
+      "rank": 139,
+      "friday_status": "cleared",
+      "flag_reason": null
     },
     {
       "week": 17,
@@ -7839,7 +7981,7 @@
       "rank": 141
     }
   ],
-  "generated_at": "2027-01-01T19:37:21.828932+00:00",
+  "generated_at": "2027-01-02T04:12:56.941145+00:00",
   "count": 141,
   "week": 17,
   "season": 2026,
